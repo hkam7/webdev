@@ -1,0 +1,39 @@
+/* SITE/ZERO — design tokens
+   "Structural Luminescence": architectural parchment, obsidian rules,
+   cobalt for anything you can act on. */
+
+:root {
+  /* palette */
+  --parchment: #f9f9f7;
+  --obsidian: #1a1a1a;
+  --cobalt: #0055ff;
+  --stone: #ebebe8;
+  --alert: #c81e1e;
+
+  /* ink */
+  --ink: #1a1a1a;
+  --ink-70: rgba(26, 26, 26, 0.7);
+  --ink-55: rgba(26, 26, 26, 0.55);
+  --ink-38: rgba(26, 26, 26, 0.38);
+
+  /* rules */
+  --line: rgba(26, 26, 26, 0.14);
+  --line-strong: rgba(26, 26, 26, 0.42);
+  --line-cobalt: rgba(0, 85, 255, 0.55);
+
+  /* type */
+  --font-display: "Saira Condensed", "Arial Narrow", Impact, sans-serif;
+  --font-body: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-serif: "Fraunces", Georgia, "Times New Roman", serif;
+
+  /* rhythm */
+  --gutter: clamp(1.25rem, 4vw, 3.75rem);
+  --void: clamp(5rem, 20vh, 14rem);
+  --hair: 1px;
+
+  /* motion */
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --fast: 0.25s;
+  --slow: 0.7s;
+}
