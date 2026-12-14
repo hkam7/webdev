@@ -191,13 +191,13 @@ body.res .orn{animation:breathe 4.5s ease-in-out infinite}@keyframes breathe{50%
 .call{padding-top:0}
 .call .box{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center;background:var(--cel);color:#2e1a12;border-radius:24px;padding:clamp(24px,4vw,44px)}
 .call h2{font-size:clamp(28px,3.4vw,38px)}.call p{margin-top:8px}
-.call .btn{background:var(--plum);color:#fff}.call .btn:hover{background:#6e4433}
+.call .btn{background:var(--plum);color:#fff}.call .btn.ghost{background:transparent;color:#2e1a12;border-color:#2e1a12}.call .btn.ghost:hover{background:#2e1a120f}.call .btn:hover{background:#6e4433}
 </style>
 <section class="call">
   <div class="wrap">
     <div class="box">
-      <div><h2>Book a 30-minute call.</h2><p>$75, or $40 for founding members.</p></div>
-      <a class="btn" id="book" href="#apply">Pick a time</a>
+      <div><h2>Talk with me.</h2><p><strong>Free 10-minute intro call</strong> to see if the community is right for you, or a <strong>30-minute deep-dive call</strong> for $75 ($40 for founding members).</p></div>
+      <div class="row" style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn" id="book10" href="#apply">Book a free 10 min call</a><a class="btn ghost" id="book" href="#apply">Book 30 min</a></div>
     </div>
   </div>
 </section>
@@ -305,9 +305,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
 
   /* ====== YOUR LINKS: paste them between the quotes ======
      SIGNUP_URL:   Formspree or Tally form link (applications go to your inbox)
-     BOOKING_URL:  Google Calendar booking page link
+     BOOKING_URL:  Google Calendar booking page link (30-min paid call)
+     BOOKING_URL_FREE: Google Calendar booking page link (free 10-min call)
      SUBSTACK_URL: e.g. https://yourname.substack.com */
-  const CONFIG = { SIGNUP_URL: "", BOOKING_URL: "", SUBSTACK_URL: "https://harshinik7.substack.com" };
+  const CONFIG = { SIGNUP_URL: "", BOOKING_URL: "", BOOKING_URL_FREE: "", SUBSTACK_URL: "https://harshinik7.substack.com" };
 
   /* ====== THE HUB: to add something, copy one line and change the words ======
      type: Project, Video, Podcast, Writing, Research, Notes, Achievement, Art (or any new word)
@@ -643,6 +644,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
   }
 
   document.getElementById('book').href = CONFIG.BOOKING_URL || 'mailto:harshini.kambhampalli7@gmail.com?subject=30-minute%20call';
+  document.getElementById('book10').href = CONFIG.BOOKING_URL_FREE || 'mailto:harshini.kambhampalli7@gmail.com?subject=Free%2010-minute%20call';
 
   const form = document.getElementById('form'), app = form.querySelector('.app'), submit = document.getElementById('submit'), sub = document.getElementById('sub'), msg = document.getElementById('msg');
   const sync = () => {
